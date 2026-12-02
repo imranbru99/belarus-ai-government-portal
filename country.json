@@ -1,0 +1,1365 @@
+{
+  "name": "Belarus",
+  "slug": "belarus",
+  "iso2": "BY",
+  "accent": "#C2272D",
+  "capital": "Minsk",
+  "officialName": "Republic of Belarus",
+  "tagline": "Minsk files of the Council of Ministers under Alexander Turchin, from the tax ministry to housing-communal services",
+  "population": "~9.1 million (2025 estimate)",
+  "departmentsOnline": 24,
+  "languages": [
+    "Belarusian",
+    "Russian"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Taxes and duties is a ministry of its own, separate from finance",
+    "Forestry, emergency situations, and housing-communal services are named ministries",
+    "Six oblasts plus the city of Minsk are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-care",
+    "ministry-of-education",
+    "ministry-of-finance",
+    "ministry-of-taxes-and-duties",
+    "ministry-of-internal-affairs",
+    "ministry-of-foreign-affairs"
+  ],
+  "nationalFocus": "Turchin's Council of Ministers in Minsk: the tax ministry, housing-communal services, and the internal passport.",
+  "geo": {
+    "levels": [
+      "Oblast",
+      "Raion",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Brest Region",
+        "districts": [
+          {
+            "name": "Brest",
+            "areas": [
+              "Brest",
+              "Baranavichy"
+            ]
+          },
+          {
+            "name": "Baranavichy",
+            "areas": [
+              "Baranavichy",
+              "Brest"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vitebsk Region",
+        "districts": [
+          {
+            "name": "Vitebsk",
+            "areas": [
+              "Vitebsk",
+              "Orsha"
+            ]
+          },
+          {
+            "name": "Orsha",
+            "areas": [
+              "Orsha",
+              "Vitebsk"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gomel Region",
+        "districts": [
+          {
+            "name": "Gomel",
+            "areas": [
+              "Gomel",
+              "Mazyr"
+            ]
+          },
+          {
+            "name": "Mazyr",
+            "areas": [
+              "Mazyr",
+              "Gomel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grodno Region",
+        "districts": [
+          {
+            "name": "Grodno",
+            "areas": [
+              "Grodno",
+              "Lida"
+            ]
+          },
+          {
+            "name": "Lida",
+            "areas": [
+              "Lida",
+              "Grodno"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Minsk Region",
+        "districts": [
+          {
+            "name": "Minsk",
+            "areas": [
+              "Minsk",
+              "Borisov"
+            ]
+          },
+          {
+            "name": "Borisov",
+            "areas": [
+              "Borisov",
+              "Minsk"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mogilev Region",
+        "districts": [
+          {
+            "name": "Mogilev",
+            "areas": [
+              "Mogilev",
+              "Bobruisk"
+            ]
+          },
+          {
+            "name": "Bobruisk",
+            "areas": [
+              "Bobruisk",
+              "Mogilev"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "City of Minsk",
+        "districts": [
+          {
+            "name": "Tsentralny",
+            "areas": [
+              "Tsentralny",
+              "Sovetsky"
+            ]
+          },
+          {
+            "name": "Sovetsky",
+            "areas": [
+              "Sovetsky",
+              "Tsentralny"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president appoints the prime minister and the Council of Ministers. A 2022 constitutional change also created the All-Belarusian People's Assembly, which the president chairs.",
+  "executive": "Verified 2 December 2026: Alexander Lukashenko is president and chairman of the All-Belarusian People's Assembly. Prime Minister Alexander Turchin leads the Council of Ministers. Health care is Alexander Khodjaev's ministry. Education is Andrei Ivanets's ministry. Taxes and duties are a separate minister, Dmitry Kiyko.",
+  "repoDescription": "Belarus portal for Alexander Turchin's Council of Ministers in Minsk: the tax ministry, housing-communal services, and the internal passport. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Government_of_Belarus",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-care",
+      "name": "Ministry of Health Care",
+      "description": "Alexander Khodjaev is minister of health care. Polyclinic attachment and hospital referrals are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Polyclinic attachment",
+          "description": "Polyclinic attachment is filed with Ministry of Health Care. Alexander Khodjaev is minister of health care. Polyclinic attachment and hospital referrals are this ministry."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Health Care. Alexander Khodjaev is minister of health care. Polyclinic attachment and hospital referrals are this ministry."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health Care. Alexander Khodjaev is minister of health care. Polyclinic attachment and hospital referrals are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Polyclinic attachment file, so Ministry of Health Care sends the applicant back.",
+        "Hospital referral slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health Care requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Health Care will not open a Polyclinic attachment file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the passport of a citizen of Belarus until Ministry of Health Care marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Polyclinic attachment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Polyclinic attachment",
+              "body": "Alexander Khodjaev is minister of health care. Polyclinic attachment and hospital referrals are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Polyclinic attachment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Polyclinic attachment receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "Andrei Ivanets is minister of education, covering schools and the education inspectorate.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education. Andrei Ivanets is minister of education, covering schools and the education inspectorate."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is filed with Ministry of Education. Andrei Ivanets is minister of education, covering schools and the education inspectorate."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education. Andrei Ivanets is minister of education, covering schools and the education inspectorate."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the School enrolment file, so Ministry of Education sends the applicant back.",
+        "Diploma recognition slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Education will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Diploma recognition with the passport of a citizen of Belarus until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Andrei Ivanets is minister of education, covering schools and the education inspectorate. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Finance handles the budget and treasury. Tax collection itself is the ministry of taxes and duties.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is filed with Ministry of Finance. Finance handles the budget and treasury. Tax collection itself is the ministry of taxes and duties."
+        },
+        {
+          "name": "Budget extract",
+          "description": "Budget extract is filed with Ministry of Finance. Finance handles the budget and treasury. Tax collection itself is the ministry of taxes and duties."
+        },
+        {
+          "name": "Finance certificate",
+          "description": "Finance certificate is filed with Ministry of Finance. Finance handles the budget and treasury. Tax collection itself is the ministry of taxes and duties."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Treasury payment file, so Ministry of Finance sends the applicant back.",
+        "Budget extract slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Finance certificate was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Finance will not open a Treasury payment file from a phone photo alone.",
+        "Keep the stamped receipt for Budget extract with the passport of a citizen of Belarus until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Treasury payment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Treasury payment",
+              "body": "Finance handles the budget and treasury. Tax collection itself is the ministry of taxes and duties. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Treasury payment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Treasury payment receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-taxes-and-duties",
+      "name": "Ministry of Taxes and Duties",
+      "description": "Dmitry Kiyko is minister of taxes and duties, a separate ministry from finance. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Receipt",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax registration certificate",
+          "description": "Tax registration certificate is filed with Ministry of Taxes and Duties. Dmitry Kiyko is minister of taxes and duties, a separate ministry from finance. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Tax return",
+          "description": "Tax return is filed with Ministry of Taxes and Duties. Dmitry Kiyko is minister of taxes and duties, a separate ministry from finance. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Duty assessment",
+          "description": "Duty assessment is filed with Ministry of Taxes and Duties. Dmitry Kiyko is minister of taxes and duties, a separate ministry from finance. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Tax registration certificate file, so Ministry of Taxes and Duties sends the applicant back.",
+        "Tax return slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Duty assessment was issued without the stamp Ministry of Taxes and Duties requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Taxes and Duties will not open a Tax registration certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Tax return with the passport of a citizen of Belarus until Ministry of Taxes and Duties marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax registration certificate",
+              "body": "Dmitry Kiyko is minister of taxes and duties, a separate ministry from finance. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Tax registration certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax registration certificate receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "description": "Ivan Kubrakov is minister of internal affairs. The internal passport and police certificates start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Internal passport",
+          "description": "Internal passport is filed with Ministry of Internal Affairs. Ivan Kubrakov is minister of internal affairs. The internal passport and police certificates start here."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Internal Affairs. Ivan Kubrakov is minister of internal affairs. The internal passport and police certificates start here."
+        },
+        {
+          "name": "Residence registration",
+          "description": "Residence registration is filed with Ministry of Internal Affairs. Ivan Kubrakov is minister of internal affairs. The internal passport and police certificates start here."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Internal passport file, so Ministry of Internal Affairs sends the applicant back.",
+        "Police clearance slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Residence registration was issued without the stamp Ministry of Internal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Internal Affairs will not open a Internal passport file from a phone photo alone.",
+        "Keep the stamped receipt for Police clearance with the passport of a citizen of Belarus until Ministry of Internal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Internal passport",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Internal passport",
+              "body": "Ivan Kubrakov is minister of internal affairs. The internal passport and police certificates start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Internal passport form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Internal passport receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is filed with Ministry of Foreign Affairs. Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Document legalisation slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the passport of a citizen of Belarus until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Foreign affairs handles consular registration and documents for use abroad. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Evgeny Kovalenko is minister of justice. Civil-status acts and criminal-record extracts are this desk.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice. Evgeny Kovalenko is minister of justice. Civil-status acts and criminal-record extracts are this desk."
+        },
+        {
+          "name": "Civil status act",
+          "description": "Civil status act is filed with Ministry of Justice. Evgeny Kovalenko is minister of justice. Civil-status acts and criminal-record extracts are this desk."
+        },
+        {
+          "name": "Notary copy",
+          "description": "Notary copy is filed with Ministry of Justice. Evgeny Kovalenko is minister of justice. Civil-status acts and criminal-record extracts are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Criminal record file, so Ministry of Justice sends the applicant back.",
+        "Civil status act slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary copy was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Justice will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Civil status act with the passport of a citizen of Belarus until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Evgeny Kovalenko is minister of justice. Civil-status acts and criminal-record extracts are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "The economy ministry handles forecasts and business-climate files. Antimonopoly cases are a different minister.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business climate query",
+          "description": "Business climate query is filed with Ministry of Economy. The economy ministry handles forecasts and business-climate files. Antimonopoly cases are a different minister."
+        },
+        {
+          "name": "Economic forecast extract",
+          "description": "Economic forecast extract is filed with Ministry of Economy. The economy ministry handles forecasts and business-climate files. Antimonopoly cases are a different minister."
+        },
+        {
+          "name": "Enterprise file",
+          "description": "Enterprise file is filed with Ministry of Economy. The economy ministry handles forecasts and business-climate files. Antimonopoly cases are a different minister."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Business climate query file, so Ministry of Economy sends the applicant back.",
+        "Economic forecast extract slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Enterprise file was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Economy will not open a Business climate query file from a phone photo alone.",
+        "Keep the stamped receipt for Economic forecast extract with the passport of a citizen of Belarus until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business climate query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business climate query",
+              "body": "The economy ministry handles forecasts and business-climate files. Antimonopoly cases are a different minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Business climate query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business climate query receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-antimonopoly-regulation-and-trade",
+      "name": "Ministry of Antimonopoly Regulation and Trade",
+      "description": "Artur Karpovich holds antimonopoly regulation and trade, separate from the economy ministry.",
+      "icon": "Scale",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Trade inspection complaint",
+          "description": "Trade inspection complaint is filed with Ministry of Antimonopoly Regulation and Trade. Artur Karpovich holds antimonopoly regulation and trade, separate from the economy ministry."
+        },
+        {
+          "name": "Antimonopoly complaint",
+          "description": "Antimonopoly complaint is filed with Ministry of Antimonopoly Regulation and Trade. Artur Karpovich holds antimonopoly regulation and trade, separate from the economy ministry."
+        },
+        {
+          "name": "Price-control query",
+          "description": "Price-control query is filed with Ministry of Antimonopoly Regulation and Trade. Artur Karpovich holds antimonopoly regulation and trade, separate from the economy ministry."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Trade inspection complaint file, so Ministry of Antimonopoly Regulation and Trade sends the applicant back.",
+        "Antimonopoly complaint slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Price-control query was issued without the stamp Ministry of Antimonopoly Regulation and Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Antimonopoly Regulation and Trade will not open a Trade inspection complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Antimonopoly complaint with the passport of a citizen of Belarus until Ministry of Antimonopoly Regulation and Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Trade inspection complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Trade inspection complaint",
+              "body": "Artur Karpovich holds antimonopoly regulation and trade, separate from the economy ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Trade inspection complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Trade inspection complaint receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-food",
+      "name": "Ministry of Agriculture and Food",
+      "description": "Yuri Gorlov is minister of agriculture and food. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farm registration",
+          "description": "Farm registration is filed with Ministry of Agriculture and Food. Yuri Gorlov is minister of agriculture and food. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Food safety certificate",
+          "description": "Food safety certificate is filed with Ministry of Agriculture and Food. Yuri Gorlov is minister of agriculture and food. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Subsidy file",
+          "description": "Subsidy file is filed with Ministry of Agriculture and Food. Yuri Gorlov is minister of agriculture and food. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Farm registration file, so Ministry of Agriculture and Food sends the applicant back.",
+        "Food safety certificate slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Subsidy file was issued without the stamp Ministry of Agriculture and Food requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Agriculture and Food will not open a Farm registration file from a phone photo alone.",
+        "Keep the stamped receipt for Food safety certificate with the passport of a citizen of Belarus until Ministry of Agriculture and Food marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farm registration",
+              "body": "Yuri Gorlov is minister of agriculture and food. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Farm registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farm registration receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-forestry",
+      "name": "Ministry of Forestry",
+      "description": "Alexander Kulik is minister of forestry, separate from natural resources. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Forest use permit",
+          "description": "Forest use permit is filed with Ministry of Forestry. Alexander Kulik is minister of forestry, separate from natural resources. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Timber ticket",
+          "description": "Timber ticket is filed with Ministry of Forestry. Alexander Kulik is minister of forestry, separate from natural resources. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Forestry lease",
+          "description": "Forestry lease is filed with Ministry of Forestry. Alexander Kulik is minister of forestry, separate from natural resources. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Forest use permit file, so Ministry of Forestry sends the applicant back.",
+        "Timber ticket slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Forestry lease was issued without the stamp Ministry of Forestry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Forestry will not open a Forest use permit file from a phone photo alone.",
+        "Keep the stamped receipt for Timber ticket with the passport of a citizen of Belarus until Ministry of Forestry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Forest use permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Forest use permit",
+              "body": "Alexander Kulik is minister of forestry, separate from natural resources. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Forest use permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Forest use permit receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-natural-resources-and-environmental-conservation",
+      "name": "Ministry of Natural Resources and Environmental Conservation",
+      "description": "Sergei Maslyak holds natural resources and environmental conservation. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Natural Resources and Environmental Conservation. Sergei Maslyak holds natural resources and environmental conservation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Resource-use licence",
+          "description": "Resource-use licence is filed with Ministry of Natural Resources and Environmental Conservation. Sergei Maslyak holds natural resources and environmental conservation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Conservation query",
+          "description": "Conservation query is filed with Ministry of Natural Resources and Environmental Conservation. Sergei Maslyak holds natural resources and environmental conservation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Environmental permit file, so Ministry of Natural Resources and Environmental Conservation sends the applicant back.",
+        "Resource-use licence slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Conservation query was issued without the stamp Ministry of Natural Resources and Environmental Conservation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Natural Resources and Environmental Conservation will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Resource-use licence with the passport of a citizen of Belarus until Ministry of Natural Resources and Environmental Conservation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Sergei Maslyak holds natural resources and environmental conservation. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-and-communal-services",
+      "name": "Ministry of Housing and Communal Services",
+      "description": "Gennady Trubilo holds housing and communal services. Apartment accounts and heating are this ministry.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Housing account",
+          "description": "Housing account is filed with Ministry of Housing and Communal Services. Gennady Trubilo holds housing and communal services. Apartment accounts and heating are this ministry."
+        },
+        {
+          "name": "Heating dispute",
+          "description": "Heating dispute is filed with Ministry of Housing and Communal Services. Gennady Trubilo holds housing and communal services. Apartment accounts and heating are this ministry."
+        },
+        {
+          "name": "Communal services complaint",
+          "description": "Communal services complaint is filed with Ministry of Housing and Communal Services. Gennady Trubilo holds housing and communal services. Apartment accounts and heating are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Housing account file, so Ministry of Housing and Communal Services sends the applicant back.",
+        "Heating dispute slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Communal services complaint was issued without the stamp Ministry of Housing and Communal Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Housing and Communal Services will not open a Housing account file from a phone photo alone.",
+        "Keep the stamped receipt for Heating dispute with the passport of a citizen of Belarus until Ministry of Housing and Communal Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing account",
+              "body": "Gennady Trubilo holds housing and communal services. Apartment accounts and heating are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Housing account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing account receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-architecture-and-construction",
+      "name": "Ministry of Architecture and Construction",
+      "description": "Alexander Studnev holds architecture and construction. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Construction permit",
+          "description": "Construction permit is filed with Ministry of Architecture and Construction. Alexander Studnev holds architecture and construction. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Design approval",
+          "description": "Design approval is filed with Ministry of Architecture and Construction. Alexander Studnev holds architecture and construction. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Building inspection",
+          "description": "Building inspection is filed with Ministry of Architecture and Construction. Alexander Studnev holds architecture and construction. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Construction permit file, so Ministry of Architecture and Construction sends the applicant back.",
+        "Design approval slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Building inspection was issued without the stamp Ministry of Architecture and Construction requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Architecture and Construction will not open a Construction permit file from a phone photo alone.",
+        "Keep the stamped receipt for Design approval with the passport of a citizen of Belarus until Ministry of Architecture and Construction marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Construction permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Construction permit",
+              "body": "Alexander Studnev holds architecture and construction. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Construction permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Construction permit receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry",
+      "name": "Ministry of Industry",
+      "description": "Alexander Yefimov is minister of industry. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Factory",
+      "accent": "#57534E",
+      "services": [
+        {
+          "name": "Industrial licence",
+          "description": "Industrial licence is filed with Ministry of Industry. Alexander Yefimov is minister of industry. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Plant registration",
+          "description": "Plant registration is filed with Ministry of Industry. Alexander Yefimov is minister of industry. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Industry export note",
+          "description": "Industry export note is filed with Ministry of Industry. Alexander Yefimov is minister of industry. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Industrial licence file, so Ministry of Industry sends the applicant back.",
+        "Plant registration slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Industry export note was issued without the stamp Ministry of Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Industry will not open a Industrial licence file from a phone photo alone.",
+        "Keep the stamped receipt for Plant registration with the passport of a citizen of Belarus until Ministry of Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Industrial licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Industrial licence",
+              "body": "Alexander Yefimov is minister of industry. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Industrial licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Industrial licence receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy",
+      "name": "Ministry of Energy",
+      "description": "Denis Moroz is minister of energy. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity contract",
+          "description": "Electricity contract is filed with Ministry of Energy. Denis Moroz is minister of energy. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Gas connection",
+          "description": "Gas connection is filed with Ministry of Energy. Denis Moroz is minister of energy. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Outage complaint",
+          "description": "Outage complaint is filed with Ministry of Energy. Denis Moroz is minister of energy. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Electricity contract file, so Ministry of Energy sends the applicant back.",
+        "Gas connection slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Outage complaint was issued without the stamp Ministry of Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Energy will not open a Electricity contract file from a phone photo alone.",
+        "Keep the stamped receipt for Gas connection with the passport of a citizen of Belarus until Ministry of Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity contract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity contract",
+              "body": "Denis Moroz is minister of energy. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Electricity contract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity contract receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-communications",
+      "name": "Ministry of Transport and Communications",
+      "description": "Alexei Lyakhnovich holds transport and communications. Informatisation is a different minister.",
+      "icon": "Train",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Transport permit",
+          "description": "Transport permit is filed with Ministry of Transport and Communications. Alexei Lyakhnovich holds transport and communications. Informatisation is a different minister."
+        },
+        {
+          "name": "Railway complaint",
+          "description": "Railway complaint is filed with Ministry of Transport and Communications. Alexei Lyakhnovich holds transport and communications. Informatisation is a different minister."
+        },
+        {
+          "name": "Road operator licence",
+          "description": "Road operator licence is filed with Ministry of Transport and Communications. Alexei Lyakhnovich holds transport and communications. Informatisation is a different minister."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Transport permit file, so Ministry of Transport and Communications sends the applicant back.",
+        "Railway complaint slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Road operator licence was issued without the stamp Ministry of Transport and Communications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Transport and Communications will not open a Transport permit file from a phone photo alone.",
+        "Keep the stamped receipt for Railway complaint with the passport of a citizen of Belarus until Ministry of Transport and Communications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Transport permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Transport permit",
+              "body": "Alexei Lyakhnovich holds transport and communications. Informatisation is a different minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Transport permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Transport permit receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-telecommunications-and-informatisation",
+      "name": "Ministry of Telecommunications and Informatisation",
+      "description": "Kirill Zalessky holds telecommunications and informatisation. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Telecommunications and Informatisation. Kirill Zalessky holds telecommunications and informatisation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Informatisation project query",
+          "description": "Informatisation project query is filed with Ministry of Telecommunications and Informatisation. Kirill Zalessky holds telecommunications and informatisation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Numbering complaint",
+          "description": "Numbering complaint is filed with Ministry of Telecommunications and Informatisation. Kirill Zalessky holds telecommunications and informatisation. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Telecom licence file, so Ministry of Telecommunications and Informatisation sends the applicant back.",
+        "Informatisation project query slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Numbering complaint was issued without the stamp Ministry of Telecommunications and Informatisation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Telecommunications and Informatisation will not open a Telecom licence file from a phone photo alone.",
+        "Keep the stamped receipt for Informatisation project query with the passport of a citizen of Belarus until Ministry of Telecommunications and Informatisation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Telecom licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Telecom licence",
+              "body": "Kirill Zalessky holds telecommunications and informatisation. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Telecom licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Telecom licence receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-social-protection",
+      "name": "Ministry of Labour and Social Protection",
+      "description": "Natalya Pavluchenko holds labour and social protection. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of Labour and Social Protection. Natalya Pavluchenko holds labour and social protection. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is filed with Ministry of Labour and Social Protection. Natalya Pavluchenko holds labour and social protection. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour and Social Protection. Natalya Pavluchenko holds labour and social protection. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Pension file file, so Ministry of Labour and Social Protection sends the applicant back.",
+        "Disability assessment slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Labour complaint was issued without the stamp Ministry of Labour and Social Protection requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Labour and Social Protection will not open a Pension file file from a phone photo alone.",
+        "Keep the stamped receipt for Disability assessment with the passport of a citizen of Belarus until Ministry of Labour and Social Protection marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pension file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pension file",
+              "body": "Natalya Pavluchenko holds labour and social protection. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Pension file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pension file receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "description": "Ruslan Chernetsky is minister of culture. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture. Ruslan Chernetsky is minister of culture. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Cultural event licence",
+          "description": "Cultural event licence is filed with Ministry of Culture. Ruslan Chernetsky is minister of culture. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Artist file",
+          "description": "Artist file is filed with Ministry of Culture. Ruslan Chernetsky is minister of culture. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Heritage permit file, so Ministry of Culture sends the applicant back.",
+        "Cultural event licence slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Artist file was issued without the stamp Ministry of Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Culture will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Cultural event licence with the passport of a citizen of Belarus until Ministry of Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Ruslan Chernetsky is minister of culture. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information",
+      "name": "Ministry of Information",
+      "description": "Marat Markov is minister of information, the media desk. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Radio",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Media registration",
+          "description": "Media registration is filed with Ministry of Information. Marat Markov is minister of information, the media desk. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Publication clearance",
+          "description": "Publication clearance is filed with Ministry of Information. Marat Markov is minister of information, the media desk. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Broadcast complaint",
+          "description": "Broadcast complaint is filed with Ministry of Information. Marat Markov is minister of information, the media desk. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Media registration file, so Ministry of Information sends the applicant back.",
+        "Publication clearance slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Broadcast complaint was issued without the stamp Ministry of Information requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Information will not open a Media registration file from a phone photo alone.",
+        "Keep the stamped receipt for Publication clearance with the passport of a citizen of Belarus until Ministry of Information marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Media registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Media registration",
+              "body": "Marat Markov is minister of information, the media desk. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Media registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Media registration receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sport-and-tourism",
+      "name": "Ministry of Sport and Tourism",
+      "description": "Sergei Kovalchuk holds sport and tourism. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Users",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Sport and Tourism. Sergei Kovalchuk holds sport and tourism. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is filed with Ministry of Sport and Tourism. Sergei Kovalchuk holds sport and tourism. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Sports event permit",
+          "description": "Sports event permit is filed with Ministry of Sport and Tourism. Sergei Kovalchuk holds sport and tourism. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Federation recognition file, so Ministry of Sport and Tourism sends the applicant back.",
+        "Hotel classification slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports event permit was issued without the stamp Ministry of Sport and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Sport and Tourism will not open a Federation recognition file from a phone photo alone.",
+        "Keep the stamped receipt for Hotel classification with the passport of a citizen of Belarus until Ministry of Sport and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federation recognition",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federation recognition",
+              "body": "Sergei Kovalchuk holds sport and tourism. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Federation recognition form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federation recognition receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-emergency-situations",
+      "name": "Ministry of Emergency Situations",
+      "description": "Vadim Sinyavsky holds emergency situations, a full ministry for rescue and fire safety.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Fire-safety certificate",
+          "description": "Fire-safety certificate is filed with Ministry of Emergency Situations. Vadim Sinyavsky holds emergency situations, a full ministry for rescue and fire safety."
+        },
+        {
+          "name": "Disaster compensation",
+          "description": "Disaster compensation is filed with Ministry of Emergency Situations. Vadim Sinyavsky holds emergency situations, a full ministry for rescue and fire safety."
+        },
+        {
+          "name": "Rescue report",
+          "description": "Rescue report is filed with Ministry of Emergency Situations. Vadim Sinyavsky holds emergency situations, a full ministry for rescue and fire safety."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Fire-safety certificate file, so Ministry of Emergency Situations sends the applicant back.",
+        "Disaster compensation slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rescue report was issued without the stamp Ministry of Emergency Situations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Emergency Situations will not open a Fire-safety certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Disaster compensation with the passport of a citizen of Belarus until Ministry of Emergency Situations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fire-safety certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fire-safety certificate",
+              "body": "Vadim Sinyavsky holds emergency situations, a full ministry for rescue and fire safety. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Fire-safety certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fire-safety certificate receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Victor Khrenin is minister of defence. Residents open the file in Minsk and must show the passport of a citizen of Belarus.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service card",
+          "description": "Military service card is filed with Ministry of Defence. Victor Khrenin is minister of defence. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Victor Khrenin is minister of defence. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of Defence. Victor Khrenin is minister of defence. Residents open the file in Minsk and must show the passport of a citizen of Belarus."
+        }
+      ],
+      "commonIssues": [
+        "The passport of a citizen of Belarus spelling does not match the Military service card file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Minsk fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original passport of a citizen of Belarus. Ministry of Defence will not open a Military service card file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the passport of a citizen of Belarus until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service card",
+              "body": "Victor Khrenin is minister of defence. Residents open the file in Minsk and must show the passport of a citizen of Belarus. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the passport of a citizen of Belarus to the form",
+              "body": "The name and number on the passport of a citizen of Belarus must match the Military service card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service card receipt before you leave Minsk. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
